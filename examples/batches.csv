@@ -1,0 +1,5 @@
+batch,condition,scorer,unit,histories,sum
+run-01,baseline,events,count,100,0
+run-02,baseline,events,count,900,180
+run-01,alternative,events,count,200,12
+run-02,alternative,events,count,800,88
